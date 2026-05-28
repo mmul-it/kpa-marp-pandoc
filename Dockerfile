@@ -13,7 +13,7 @@
 # [1] https://github.com/mmul-it/kpa
 
 # Set Debian container version
-ARG DEBIAN_VERSION='12.9-slim'
+ARG DEBIAN_VERSION='13.5-slim'
 
 # We rely on Debian Stable
 FROM docker.io/debian:${DEBIAN_VERSION}
@@ -23,8 +23,8 @@ ARG DEBIAN_FRONTEND=noninteractive
 ENV TZ=Etc/UTC
 
 # Set Software components versions
-ENV NODE_VERSION='20'
-ENV MARP_VERSION='v4.1.1'
+ENV NODE_VERSION='24'
+ENV MARP_VERSION='v4.4.0'
 
 # Install required system packages
 RUN apt update &&\
